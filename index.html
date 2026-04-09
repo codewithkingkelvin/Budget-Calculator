@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Budget App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>
+        BUDGET APP - <small><i>by king kelvin.</i></small>
+      </h1>
+
+      <div class="top">
+        <!-- Budget Input -->
+        <div class="box green-box">
+          <p>Please Enter Your Budget</p>
+          <input type="number" id="budget-input" />
+          <button id="add-budget">Add Budget</button>
+        </div>
+
+        <!-- Summary -->
+        <div class="summary">
+          <div>
+            <p>BUDGET</p>
+            <h2 class="green" id="budget-value">₦0</h2>
+          </div>
+          <div>
+            <p>EXPENSES</p>
+            <h2 class="red" id="expense-value">₦0</h2>
+          </div>
+          <div>
+            <p>BALANCE</p>
+            <h2 id="balance-value">₦0</h2>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom">
+        <!-- Expense Input -->
+        <div class="box red-box">
+          <p>Please Enter Your Expense</p>
+          <input type="text" id="expense-title" />
+
+          <p>Please Enter Your Expense Amount</p>
+          <input type="number" id="expense-amount" />
+
+          <button id="add-expense">Add Expense</button>
+        </div>
+
+        <!-- Expense List -->
+        <div class="box">
+          <div class="list-header">
+            <span>Expense Title</span>
+            <span>Expense Value</span>
+          </div>
+          <div id="expense-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

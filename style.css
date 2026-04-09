@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #2c3e50, #4ca1af);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 900px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.top,
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.box {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 5px;
+  width: 48%;
+}
+
+.green-box {
+  border-color: green;
+}
+
+.red-box {
+  border-color: red;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+#add-budget {
+  background: green;
+  color: white;
+}
+
+#add-expense {
+  background: red;
+  color: white;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 48%;
+  text-align: center;
+}
+
+.green {
+  color: green;
+}
+
+.red {
+  color: red;
+}
+
+#balance-value {
+  color: #333;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#expense-list div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
